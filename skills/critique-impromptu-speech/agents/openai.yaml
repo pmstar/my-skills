@@ -1,0 +1,4 @@
+interface:
+  display_name: "即兴演讲专业点评"
+  short_description: "基于系统演讲方法论完成证据化点评、场景评分与训练建议。"
+  default_prompt: "使用 $critique-impromptu-speech 点评这段即兴演讲，并给出优先级明确的改进建议。"
